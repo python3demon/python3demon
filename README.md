@@ -4,8 +4,6 @@
 
 *Разработчик на Python, сторонник чистого кода.*
 
-[![roadmap.sh](https://roadmap.sh/card/wide/69cc2e506ead7173a7be4222?variant=dark&roadmaps=%2Cpython%2Cbackend%2Csql)](https://roadmap.sh)
-
 </div>
 
 ## 📜 Важное примечание о лицензировании (Манифест)
